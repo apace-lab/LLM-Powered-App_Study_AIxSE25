@@ -36,7 +36,9 @@ If you use this dataset or code, please cite our paper:
 @inproceedings{llm-apps-2025,
   title     = {Rising Fast, Prone to Risk: How Open-Source LLM-Powered Apps Are Designed and Secured},
   author    = {Julia Gomezrangel, Alvaro Vazquez, Young Lee, Kadir Alpaslan Demir, Bozhen Liu},
-  booktitle = {Proceedings of [Conference Name]},
-  year      = {2025}
+  booktitle = {Proceedings of the Artificial Intelligence x Software Engineering (AIxSE)},
+  year      = {2025},
+  publisher = {AIxSE},
+  note      = {Accepted papers submitted for inclusion in IEEE Xplore}
 }
 ```
